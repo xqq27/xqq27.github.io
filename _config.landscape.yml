@@ -1,0 +1,4 @@
+deploy:
+  type: git
+  repository: https://github.com/xqq27/xqq27.github.io.git
+  branch: master
